@@ -18,7 +18,6 @@
 
  - <img src = "https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white" alt="sharp-logo" />
 
- - <img src = "	https://img.shields.io/badge/react%20os-0088CC?style=for-the-badge&logo=reactos&logoColor=whit" />
  
  
 
